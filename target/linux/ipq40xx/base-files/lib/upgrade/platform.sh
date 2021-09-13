@@ -73,7 +73,8 @@ platform_do_upgrade() {
 	luma,wrtq-329acn |\
 	mobipromo,cm520-79f |\
 	netgear,wac510 |\
-	qxwlan,e2600ac-c2)
+	qxwlan,e2600ac-c2 |\
+	xiaomi,miwifi-mesh-d01)
 		nand_do_upgrade "$1"
 		;;
 	alfa-network,ap120c-ac)
